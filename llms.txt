@@ -1,0 +1,16 @@
+# skillkit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [skillkit](https://docs.rs/skillkit): v?, 
+- [skillkit-core](https://docs.rs/skillkit-core): v?, 
+- [skillkit-store](https://docs.rs/skillkit-store): v?, 
+
+## Docs
+
+- [skillkit site](https://skillkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/skillkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
