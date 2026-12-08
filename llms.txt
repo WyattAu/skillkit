@@ -1,12 +1,12 @@
 # skillkit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Tooling for the agent-skill economy: lint, package, verify, and audit SKILL.md skills. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [skillkit](https://docs.rs/skillkit): v?, 
-- [skillkit-core](https://docs.rs/skillkit-core): v?, 
-- [skillkit-store](https://docs.rs/skillkit-store): v?, 
+- [skillkit](https://docs.rs/skillkit): v0.1.5, Tooling for the agent-skill economy: lint, package, verify, and audit SKILL.md skills
+- [skillkit-core](https://docs.rs/skillkit-core): v0.1.0, Strict SKILL.md parsing and linting: typed manifest, unknown-field denial
+- [skillkit-store](https://docs.rs/skillkit-store): v0.1.2, Deterministic SKILLPACK archives in a cas-kit content-addressed store
 
 ## Docs
 
