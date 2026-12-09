@@ -14,3 +14,4 @@
 - [Source](https://github.com/WyattAu/skillkit)
 - [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
 - [Estate tools](https://tools.wyattau.com/)
+<!-- build 2026-12-09 refresh: area-links deployment -->
