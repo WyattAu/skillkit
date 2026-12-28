@@ -62,3 +62,14 @@ has formats and marketplaces but no tooling layer:
 | `skillkit` (CLI) | commands + `audit` | [`signalkit-integrity`](https://crates.io/crates/signalkit-integrity), [`fetch-kit`](https://crates.io/crates/fetch-kit) |
 
 Apache-2.0. Part of the [WyattAu](https://github.com/WyattAu) toolkit estate.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Requirements (lint/pack/verify/audit contract) | `REQUIREMENTS.md` |
+| Workspace crate map | `Cargo.toml` |
+| CLI entry and commands | `crates/skillkit/` |
+| Parse and lint core | `crates/skillkit-core/` |
+| Content-addressed SKILLPACK1 store | `crates/skillkit-store/` |
+| Batch audit reports (of record) | `reports/` |
